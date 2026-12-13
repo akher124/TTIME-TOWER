@@ -1,0 +1,3 @@
+# Ye versions maine test kiye hain
+python-telegram-bot==22.6
+aiohttp>=3.9,<4

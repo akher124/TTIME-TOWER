@@ -1,0 +1,107 @@
+TIME TOWER - 1 PAGE GUIDE
+=========================
+
+Bas itna karna hai. 15 minute. Koi paisa nahi.
+
+
+STEP 0 - game dekho (0 minute, kuch nahi chahiye)
+--------------------------------------------------
+index.html pe double click karo. Game khul jayega.
+Ye kar ke dekh lo pehle. Kuch install nahi karna.
+
+
+STEP 1 - bot banao (2 minute)
+-----------------------------
+Telegram kholo. Search me likho:  @BotFather
+(blue tick wala, official)
+
+Usme message bhejo:  /newbot
+
+Wo poochega naam. Likh do:  Time Tower
+
+Phir poochega username. Aisa likho jo "bot" pe khatam ho,
+aur duniya me kisi ne na liya ho. Jaise:
+
+   timetower_rahul_bot
+
+Reject ho jaye to thoda badal do, jaise timetower_rahul_1_bot
+
+Uske baad BotFather ek lambi line dega. Wahi TOKEN hai.
+Aisa dikhta hai:
+
+   1234567890:AAHfk3xxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+Wo copy kar lo. Kahin likh ke rakh lo.
+KISI KO MAT DENA. Mujhe chat me MAT bhejna.
+
+
+STEP 2 - free account banao (5 minute)
+--------------------------------------
+github.com kholo -> Sign up -> email se account
+render.com kholo  -> Get Started -> GitHub se sign up
+
+Dono free hain. Card nahi maangte.
+
+
+STEP 3 - files chadhao (3 minute)
+---------------------------------
+GitHub me login karke:
+
+  + (upar right)  ->  New repository
+  naam: time-tower
+  Create repository
+
+Agli screen pe link hoga: "uploading an existing file"
+Uspe click karo. Ye 5 files drag karo:
+
+  index.html
+  bot.py
+  requirements.txt
+  render.yaml
+  Procfile
+
+token.txt ko MAT chadhao. Baaki files bhi mat chadhao.
+Neeche green button: Commit changes
+
+
+STEP 4 - chalao (3 minute)
+--------------------------
+render.com pe:
+  New +  ->  Blueprint  ->  time-tower chuno  ->  Connect
+
+Render ek box dikhayega jisme BOT_TOKEN likha hoga.
+Step 1 wala token wahan paste karo.  (yahi jagah hai token ki)
+
+  Create / Apply  dabao.
+
+2-3 minute wait. Log me ye dikhna chahiye:
+
+  webhook set: https://....onrender.com/hook
+  bot ready
+
+
+STEP 5 - khelo
+--------------
+Telegram me apne bot ko kholo. Uska link aisa hoga:
+
+  t.me/tumhara_username
+
+/start bhejo. "Play Time Tower" button aayega. Daba do.
+Game Telegram ke andar khul jayega.
+
+
+AGAR ATKA TO
+------------
+- "Token nahi mila"  -> token.txt nahi mila. Ya Render me BOT_TOKEN set nahi hua
+- "Token galat hai"  -> token poora copy nahi hua. Dobara copy karo
+- bot reply nahi karta -> Render free 15 min me so jata hai.
+                            /start bhejo, 50 second wait karo
+- button "not found" -> Render me WEBAPP_URL haath se set kiya ho to hata do
+
+
+DHYAN RAKHO
+-----------
+Ye demo hai. Sirf AGE points. Koi real paisa nahi.
+Na deposit, na withdrawal. Task se coins abhi nahi hai.
+
+Poora detail wala guide: README.md
